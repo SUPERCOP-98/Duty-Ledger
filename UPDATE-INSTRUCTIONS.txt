@@ -1,0 +1,10 @@
+UPDATE YOUR EXISTING GITHUB PAGES APP
+1. Export a backup from the app before updating.
+2. Download and extract this ZIP.
+3. Open your existing repository: supercop-98/Duty-Service-Ledger.
+4. Upload/replace index.html, service-worker.js and manifest.webmanifest in the repository root.
+5. Upload/replace both files inside the icons folder (icons/icon-192.png and icons/icon-512.png).
+6. Commit the changes directly to the main branch.
+7. Wait for GitHub Pages to redeploy.
+8. Open the same app URL in Chrome while online, refresh, then close and reopen the home-screen shortcut.
+Do not clear Chrome site data; your duty records are stored locally in the browser.
