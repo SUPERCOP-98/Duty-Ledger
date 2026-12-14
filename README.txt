@@ -23,6 +23,8 @@
 - Duty entries are saved in browser storage on that phone, for this website address.
 - Do not clear Chrome site data for the website; that can erase saved entries.
 - Export a backup regularly from the app.
+- Updated the deployment.
+
 - If you use a different phone or browser, import your exported JSON backup there.
 - Keep the same GitHub Pages URL when updating the app. Changing the URL creates a separate browser storage area.
 - GitHub Pages hosting is public by default: anyone who knows the URL can open the app, although each person's records remain stored locally in their own browser. Do not enter sensitive personal information if you do not want it on a device accessible to others.
